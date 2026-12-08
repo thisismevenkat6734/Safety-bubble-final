@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="Safety Bubble — personal safety tools, no account required.">
+<title>Safety Bubble — You're never alone</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="#" aria-label="Safety Bubble home"><span class="brand-mark">✦</span><span>Safety<span class="brand-light">Bubble</span></span></a>
+<div class="top-actions"><span class="guest-pill"><i></i> Guest mode</span><button class="icon-btn" id="installBtn" hidden aria-label="Install app">⇩</button><button class="icon-btn" id="settingsBtn" aria-label="Privacy and settings">⚙</button></div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow"><span class="pulse"></span> PERSONAL SAFETY COMPANION</p>
+<h1>Your safety.<br><em>Your circle.<br>Your control.</em></h1>
+<p class="hero-sub">Quick access to emergency actions, trusted people and journey tools. Start immediately — no login or registration required.</p>
+<div class="hero-cta"><button class="btn btn-danger btn-large" id="heroSOS"><span>✦</span> Emergency SOS</button><button class="btn btn-quiet" id="setupContacts">Set up trusted contacts <span>→</span></button></div>
+<div class="trust-line"><span>●</span> No account · No cloud profile · Your choices stay on this device</div></div>
+<div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="shield"><span>✦</span></div><div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div><div class="art-label label-one"><b>01</b><span>BE READY</span></div><div class="art-label label-two"><b>02</b><span>STAY CONNECTED</span></div></div>
+</section>
+<section class="status-grid" aria-label="Device status">
+<article class="status-card"><div class="status-icon">⌖</div><div><span class="muted-label">LOCATION</span><strong id="locationStatus">Not shared</strong><small id="locationDetail">Enable only when needed</small></div><button class="mini-link" id="locationBtn">Enable</button></article>
+<article class="status-card"><div class="status-icon">♡</div><div><span class="muted-label">TRUSTED CIRCLE</span><strong id="contactStatus">Not set up</strong><small id="contactDetail">Add people you trust</small></div><button class="mini-link" id="contactBtn">Add</button></article>
+<article class="status-card"><div class="status-icon">◷</div><div><span class="muted-label">SAFE JOURNEY</span><strong id="journeyStatus">Not active</strong><small id="journeyDetail">Share a trip with your circle</small></div><button class="mini-link" id="journeyBtn">Start</button></article>
+</section>
+<section class="section-heading"><div><p class="eyebrow">YOUR QUICK ACTIONS</p><h2>Safety tools</h2></div><span class="section-note">Available in guest mode</span></section>
+<section class="tools-grid">
+<button class="tool-card tool-emergency" id="callCard"><span class="tool-icon">☎</span><span class="tool-title">Emergency call</span><span class="tool-desc">Call local emergency services</span><span class="tool-arrow">↗</span></button>
+<button class="tool-card" id="contactsCard"><span class="tool-icon">♡</span><span class="tool-title">Trusted contacts</span><span class="tool-desc">Manage people you can reach</span><span class="tool-arrow">↗</span></button>
+<button class="tool-card" id="locationCard"><span class="tool-icon">⌖</span><span class="tool-title">Share my location</span><span class="tool-desc">Prepare a map link to share</span><span class="tool-arrow">↗</span></button>
+<button class="tool-card" id="journeyCard"><span class="tool-icon">⇢</span><span class="tool-title">Safe journey</span><span class="tool-desc">Set a destination and check-in</span><span class="tool-arrow">↗</span></button>
+<button class="tool-card" id="safetyPlanCard"><span class="tool-icon">▤</span><span class="tool-title">Safety plan</span><span class="tool-desc">Personal emergency checklist</span><span class="tool-arrow">↗</span></button>
+<button class="tool-card" id="guideCard"><span class="tool-icon">＋</span><span class="tool-title">Help & guidance</span><span class="tool-desc">How the tools work and limits</span><span class="tool-arrow">↗</span></button>
+</section>
+<section class="bottom-banner"><div class="banner-mark">✦</div><div><strong>You stay in control.</strong><p>Safety Bubble never silently sends your location or contacts. You choose what to share and with whom.</p></div><button class="btn btn-outline" id="privacyBtn">Privacy controls</button></section>
+<footer><span>SAFETY BUBBLE</span><span>Protect · Prevent · Respond</span><span>Guest-first by design</span></footer>
+</main>
+<dialog id="appDialog" class="app-dialog" aria-labelledby="dialogTitle"><form method="dialog" class="dialog-head"><div><p class="eyebrow" id="dialogEyebrow">SAFETY BUBBLE</p><h2 id="dialogTitle">Title</h2></div><button class="close-btn" aria-label="Close dialog">×</button></form><div class="dialog-body" id="dialogBody"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js" defer></script>
+</body></html>
